@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Copiar Código HTML</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+    }
+    pre {
+      background-color: #1e1e1e;
+      color: #00ff88;
+      padding: 20px;
+      overflow-x: auto;
+      border-radius: 10px;
+      font-size: 14px;
+    }
+    button {
+      display: block;
+      margin: 20px auto;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📋 Copie o código abaixo</h1>
+
+<button onclick="copiarCodigo()">Copiar Código</button>
+
+<pre id="codigo">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-BR"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+
+    /* TAREFA: ALTERE O TITULO PARA O SEU NOME */
+    /* TAREFA: ALTERE A COR DO PARAGRAFIO PARA VERDE */
+    /* TAREFA: MUDE O TAMANHO DA FONTE DO PARAGRAFO PARA 20 */
+
+    &lt;title&gt;Site do João Paulo&lt;/title&gt;
+
+    &lt;style&gt;
+        body {
+            background-color: #e0f2fe;
+            font-family: 'Courier New', Courier, monospace, sans-serif;
+            margin: 40px;
+        }
+        h1 {
+            color: #0369a1;
+            text-align: center;
+            font-size: 45px;
+        }
+        p {
+            text-align: justify;
+            font-size: 18px;
+        }
+        .destaque {
+            background-color: yellow;
+            color: red;
+            font-weight: bold;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+    /* TAREFA: ALTERE TITULO PARA AVALIAÇÃO DE ROBOTICA */
+    /* TAREFA: INSIRA A FOTO DO COLEGIO */
+    /* TAREFA: MUDE O TAMANHO PARA 250PX */
+
+    &lt;h1&gt;Olá, mundo!&lt;/h1&gt;
+
+    &lt;img src="" width="300"&gt;
+
+    &lt;h2&gt;Este é o meu primeiro site em HTML&lt;/h2&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+<script>
+function copiarCodigo() {
+  const texto = document.getElementById("codigo").innerText;
+  navigator.clipboard.writeText(texto);
+  alert("Código copiado!");
+}
+</script>
+
+</body>
+</html>
